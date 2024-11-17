@@ -1,3 +1,5 @@
+### This feature only works on versions above 1.20.5!
+
 To add a custom villager trade to the game, create a file called `custom_trades.json` in `data/<namespace>/utils`.
 
 Fields:
