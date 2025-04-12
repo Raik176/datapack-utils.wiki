@@ -24,7 +24,7 @@ Fields:
 **Fields marked with an * are optional!**
 
 Fields:
-  - `id` Item id of this item. Must not be air.
-  - `count` Count of this item. Must be above 0.
+  - `id` Item id of this item. Must not be `air`.
+  - `count` Count/Stack amount of this item. Must be above `0`.
   - `components` Components of this item. **Only for 1.20.5+**. Default value is none.*
   - `tag` NBT of this item. **Only for versions below 1.20.5**. Default value is none.*
